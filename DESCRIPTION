@@ -1,0 +1,13 @@
+Package: sigaltNiche
+Type: Package
+Title: Ecological niche shape and overlap - ellipsoids, kernel hypervolumes and Broennimann tests
+Version: 0.1.0
+Authors@R: person("Eduardo Juventino", "Ramírez Chávez", role = c("aut", "cre"),
+                  email = "sigaltsig@gmail.com")
+Description: Minimum-volume (robust) ellipsoid niche models with ntbox-style variable selection (partial ROC, omission, AUC), one ellipsoid per group with Monte Carlo volumetric overlap, Gaussian kernel hypervolumes with gap profiles and bandwidth sensitivity, and environmental-space overlap (Schoener's D) with equivalence and similarity tests.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: MASS, robustbase, utils, stats, graphics, grDevices, tools
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
